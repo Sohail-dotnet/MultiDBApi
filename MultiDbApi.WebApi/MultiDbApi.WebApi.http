@@ -1,0 +1,6 @@
+@MultiDbApi.WebApi_HostAddress = http://localhost:5277
+
+GET {{MultiDbApi.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
